@@ -3,23 +3,23 @@
   {
    "id": "prism",
    "title": "Prism",
-   "description": "Rainbows and prisms drawn on black paper. SVG with PNG preview.",
+   "description": "Rainbow and prism drawn on black paper, three versions. SVG with PNG preview.",
    "order": 0,
-   "count": 3
+   "count": 1
   },
   {
    "id": "glaze",
-   "title": "Glaze",
-   "description": "Flat cut-paper wallpapers made for Glaze. MIT OR Apache-2.0.",
+   "title": "Desktop",
+   "description": "Flat cut-paper wallpapers made for Glaze, landscape, light and dark. MIT OR Apache-2.0.",
    "order": 1,
-   "count": 22
+   "count": 11
   },
   {
-   "id": "places",
-   "title": "Places",
-   "description": "Landscape and city wallpapers collected from wallpaperflare.com. Not my artwork.",
+   "id": "phone",
+   "title": "Phone",
+   "description": "Portrait wallpapers for phones, 1080x2340. A short pick.",
    "order": 2,
-   "count": 3
+   "count": 6
   }
  ],
  "items": [
@@ -48,59 +48,79 @@
      "bytes": 1495273,
      "size": "1.4 MB"
     }
-   ]
-  },
-  {
-   "id": "prism-rainbow-black-paper-alt",
-   "title": "Rainbow on black paper, alt",
-   "category": "prism",
-   "w": 1600,
-   "h": 1000,
-   "thumb": "thumbs/prism/rainbow-black-paper-alt.jpg",
-   "view": "view/prism/rainbow-black-paper-alt.jpg",
-   "files": [
+   ],
+   "variants": [
     {
-     "path": "images/prism/rainbow-black-paper-alt.svg",
-     "ext": "svg",
+     "label": "Version 1",
+     "view": "view/prism/rainbow-black-paper.jpg",
      "w": 1600,
      "h": 1000,
-     "bytes": 51286,
-     "size": "50 KB"
+     "files": [
+      {
+       "path": "images/prism/rainbow-black-paper.svg",
+       "ext": "svg",
+       "w": 1600,
+       "h": 1000,
+       "bytes": 39481,
+       "size": "39 KB"
+      },
+      {
+       "path": "images/prism/rainbow-black-paper.png",
+       "ext": "png",
+       "w": 1600,
+       "h": 1000,
+       "bytes": 1495273,
+       "size": "1.4 MB"
+      }
+     ]
     },
     {
-     "path": "images/prism/rainbow-black-paper-alt.png",
-     "ext": "png",
+     "label": "Version 2",
+     "view": "view/prism/rainbow-black-paper-alt.jpg",
      "w": 1600,
      "h": 1000,
-     "bytes": 2142908,
-     "size": "2.0 MB"
-    }
-   ]
-  },
-  {
-   "id": "prism-prism-black-paper",
-   "title": "Prism on black paper",
-   "category": "prism",
-   "w": 1600,
-   "h": 1000,
-   "thumb": "thumbs/prism/prism-black-paper.jpg",
-   "view": "view/prism/prism-black-paper.jpg",
-   "files": [
-    {
-     "path": "images/prism/prism-black-paper.svg",
-     "ext": "svg",
-     "w": 1600,
-     "h": 1000,
-     "bytes": 45093,
-     "size": "44 KB"
+     "files": [
+      {
+       "path": "images/prism/rainbow-black-paper-alt.svg",
+       "ext": "svg",
+       "w": 1600,
+       "h": 1000,
+       "bytes": 51286,
+       "size": "50 KB"
+      },
+      {
+       "path": "images/prism/rainbow-black-paper-alt.png",
+       "ext": "png",
+       "w": 1600,
+       "h": 1000,
+       "bytes": 2142908,
+       "size": "2.0 MB"
+      }
+     ]
     },
     {
-     "path": "images/prism/prism-black-paper.png",
-     "ext": "png",
+     "label": "Version 3",
+     "view": "view/prism/prism-black-paper.jpg",
      "w": 1600,
      "h": 1000,
-     "bytes": 1329835,
-     "size": "1.3 MB"
+     "files": [
+      {
+       "path": "images/prism/prism-black-paper.svg",
+       "ext": "svg",
+       "w": 1600,
+       "h": 1000,
+       "bytes": 45093,
+       "size": "44 KB"
+      },
+      {
+       "path": "images/prism/prism-black-paper.png",
+       "ext": "png",
+       "w": 1600,
+       "h": 1000,
+       "bytes": 1329835,
+       "size": "1.3 MB"
+      }
+     ]
     }
    ]
   },
@@ -140,25 +160,6 @@
    ]
   },
   {
-   "id": "glaze-classic-teal-dark-portrait",
-   "title": "Classic teal dark portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/classic-teal-dark-portrait-1080x2340.jpg",
-   "view": "view/glaze/classic-teal-dark-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/classic-teal-dark-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 542415,
-     "size": "530 KB"
-    }
-   ]
-  },
-  {
    "id": "glaze-classic-teal-light-landscape",
    "title": "Classic teal light landscape",
    "category": "glaze",
@@ -190,25 +191,6 @@
      "h": 800,
      "bytes": 172222,
      "size": "168 KB"
-    }
-   ]
-  },
-  {
-   "id": "glaze-classic-teal-light-portrait",
-   "title": "Classic teal light portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/classic-teal-light-portrait-1080x2340.jpg",
-   "view": "view/glaze/classic-teal-light-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/classic-teal-light-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 482687,
-     "size": "471 KB"
     }
    ]
   },
@@ -248,25 +230,6 @@
    ]
   },
   {
-   "id": "glaze-draft-dark-portrait",
-   "title": "Draft dark portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/draft-dark-portrait-1080x2340.jpg",
-   "view": "view/glaze/draft-dark-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/draft-dark-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 603697,
-     "size": "590 KB"
-    }
-   ]
-  },
-  {
    "id": "glaze-draft-light-landscape",
    "title": "Draft light landscape",
    "category": "glaze",
@@ -298,25 +261,6 @@
      "h": 800,
      "bytes": 291482,
      "size": "285 KB"
-    }
-   ]
-  },
-  {
-   "id": "glaze-draft-light-portrait",
-   "title": "Draft light portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/draft-light-portrait-1080x2340.jpg",
-   "view": "view/glaze/draft-light-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/draft-light-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 645396,
-     "size": "630 KB"
     }
    ]
   },
@@ -356,25 +300,6 @@
    ]
   },
   {
-   "id": "glaze-hills-hard-edge-dark-portrait",
-   "title": "Hills hard edge dark portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/hills-hard-edge-dark-portrait-1080x2340.jpg",
-   "view": "view/glaze/hills-hard-edge-dark-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/hills-hard-edge-dark-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 934347,
-     "size": "912 KB"
-    }
-   ]
-  },
-  {
    "id": "glaze-hills-hard-edge-light-landscape",
    "title": "Hills hard edge light landscape",
    "category": "glaze",
@@ -406,25 +331,6 @@
      "h": 800,
      "bytes": 359493,
      "size": "351 KB"
-    }
-   ]
-  },
-  {
-   "id": "glaze-hills-hard-edge-light-portrait",
-   "title": "Hills hard edge light portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/hills-hard-edge-light-portrait-1080x2340.jpg",
-   "view": "view/glaze/hills-hard-edge-light-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/hills-hard-edge-light-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 1066768,
-     "size": "1.0 MB"
     }
    ]
   },
@@ -464,25 +370,6 @@
    ]
   },
   {
-   "id": "glaze-kiln-dark-portrait",
-   "title": "Kiln dark portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/kiln-dark-portrait-1080x2340.jpg",
-   "view": "view/glaze/kiln-dark-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/kiln-dark-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 661590,
-     "size": "646 KB"
-    }
-   ]
-  },
-  {
    "id": "glaze-kiln-light-landscape",
    "title": "Kiln light landscape",
    "category": "glaze",
@@ -514,25 +401,6 @@
      "h": 800,
      "bytes": 328852,
      "size": "321 KB"
-    }
-   ]
-  },
-  {
-   "id": "glaze-kiln-light-portrait",
-   "title": "Kiln light portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/kiln-light-portrait-1080x2340.jpg",
-   "view": "view/glaze/kiln-light-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/kiln-light-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 797400,
-     "size": "779 KB"
     }
    ]
   },
@@ -572,25 +440,6 @@
    ]
   },
   {
-   "id": "glaze-margin-dark-portrait",
-   "title": "Margin dark portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/margin-dark-portrait-1080x2340.jpg",
-   "view": "view/glaze/margin-dark-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/margin-dark-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 459643,
-     "size": "449 KB"
-    }
-   ]
-  },
-  {
    "id": "glaze-margin-light-landscape",
    "title": "Margin light landscape",
    "category": "glaze",
@@ -622,25 +471,6 @@
      "h": 800,
      "bytes": 171288,
      "size": "167 KB"
-    }
-   ]
-  },
-  {
-   "id": "glaze-margin-light-portrait",
-   "title": "Margin light portrait",
-   "category": "glaze",
-   "w": 1080,
-   "h": 2340,
-   "thumb": "thumbs/glaze/margin-light-portrait-1080x2340.jpg",
-   "view": "view/glaze/margin-light-portrait-1080x2340.jpg",
-   "files": [
-    {
-     "path": "images/glaze/margin-light-portrait-1080x2340.png",
-     "ext": "png",
-     "w": 1080,
-     "h": 2340,
-     "bytes": 442252,
-     "size": "432 KB"
     }
    ]
   },
@@ -680,78 +510,116 @@
    ]
   },
   {
-   "id": "glaze-night-paper-dark-portrait",
-   "title": "Night paper dark portrait",
-   "category": "glaze",
+   "id": "phone-classic-teal-dark-portrait",
+   "title": "Classic teal dark portrait",
+   "category": "phone",
    "w": 1080,
    "h": 2340,
-   "thumb": "thumbs/glaze/night-paper-dark-portrait-1080x2340.jpg",
-   "view": "view/glaze/night-paper-dark-portrait-1080x2340.jpg",
+   "thumb": "thumbs/phone/classic-teal-dark-portrait-1080x2340.jpg",
+   "view": "view/phone/classic-teal-dark-portrait-1080x2340.jpg",
    "files": [
     {
-     "path": "images/glaze/night-paper-dark-portrait-1080x2340.png",
+     "path": "images/phone/classic-teal-dark-portrait-1080x2340.png",
+     "ext": "png",
+     "w": 1080,
+     "h": 2340,
+     "bytes": 542415,
+     "size": "530 KB"
+    }
+   ]
+  },
+  {
+   "id": "phone-draft-dark-portrait",
+   "title": "Draft dark portrait",
+   "category": "phone",
+   "w": 1080,
+   "h": 2340,
+   "thumb": "thumbs/phone/draft-dark-portrait-1080x2340.jpg",
+   "view": "view/phone/draft-dark-portrait-1080x2340.jpg",
+   "files": [
+    {
+     "path": "images/phone/draft-dark-portrait-1080x2340.png",
+     "ext": "png",
+     "w": 1080,
+     "h": 2340,
+     "bytes": 603697,
+     "size": "590 KB"
+    }
+   ]
+  },
+  {
+   "id": "phone-hills-hard-edge-dark-portrait",
+   "title": "Hills hard edge dark portrait",
+   "category": "phone",
+   "w": 1080,
+   "h": 2340,
+   "thumb": "thumbs/phone/hills-hard-edge-dark-portrait-1080x2340.jpg",
+   "view": "view/phone/hills-hard-edge-dark-portrait-1080x2340.jpg",
+   "files": [
+    {
+     "path": "images/phone/hills-hard-edge-dark-portrait-1080x2340.png",
+     "ext": "png",
+     "w": 1080,
+     "h": 2340,
+     "bytes": 934347,
+     "size": "912 KB"
+    }
+   ]
+  },
+  {
+   "id": "phone-kiln-dark-portrait",
+   "title": "Kiln dark portrait",
+   "category": "phone",
+   "w": 1080,
+   "h": 2340,
+   "thumb": "thumbs/phone/kiln-dark-portrait-1080x2340.jpg",
+   "view": "view/phone/kiln-dark-portrait-1080x2340.jpg",
+   "files": [
+    {
+     "path": "images/phone/kiln-dark-portrait-1080x2340.png",
+     "ext": "png",
+     "w": 1080,
+     "h": 2340,
+     "bytes": 661590,
+     "size": "646 KB"
+    }
+   ]
+  },
+  {
+   "id": "phone-margin-dark-portrait",
+   "title": "Margin dark portrait",
+   "category": "phone",
+   "w": 1080,
+   "h": 2340,
+   "thumb": "thumbs/phone/margin-dark-portrait-1080x2340.jpg",
+   "view": "view/phone/margin-dark-portrait-1080x2340.jpg",
+   "files": [
+    {
+     "path": "images/phone/margin-dark-portrait-1080x2340.png",
+     "ext": "png",
+     "w": 1080,
+     "h": 2340,
+     "bytes": 459643,
+     "size": "449 KB"
+    }
+   ]
+  },
+  {
+   "id": "phone-night-paper-dark-portrait",
+   "title": "Night paper dark portrait",
+   "category": "phone",
+   "w": 1080,
+   "h": 2340,
+   "thumb": "thumbs/phone/night-paper-dark-portrait-1080x2340.jpg",
+   "view": "view/phone/night-paper-dark-portrait-1080x2340.jpg",
+   "files": [
+    {
+     "path": "images/phone/night-paper-dark-portrait-1080x2340.png",
      "ext": "png",
      "w": 1080,
      "h": 2340,
      "bytes": 749127,
      "size": "732 KB"
-    }
-   ]
-  },
-  {
-   "id": "places-apartment-blocks",
-   "title": "Apartment blocks",
-   "category": "places",
-   "w": 1600,
-   "h": 1021,
-   "thumb": "thumbs/places/apartment-blocks.jpg",
-   "view": "view/places/apartment-blocks.jpg",
-   "files": [
-    {
-     "path": "images/places/apartment-blocks.jpg",
-     "ext": "jpg",
-     "w": 1600,
-     "h": 1021,
-     "bytes": 500504,
-     "size": "489 KB"
-    }
-   ]
-  },
-  {
-   "id": "places-crater-lake",
-   "title": "Crater lake",
-   "category": "places",
-   "w": 3456,
-   "h": 2234,
-   "thumb": "thumbs/places/crater-lake.jpg",
-   "view": "view/places/crater-lake.jpg",
-   "files": [
-    {
-     "path": "images/places/crater-lake.jpg",
-     "ext": "jpg",
-     "w": 3456,
-     "h": 2234,
-     "bytes": 6265299,
-     "size": "6.0 MB"
-    }
-   ]
-  },
-  {
-   "id": "places-granite-valley",
-   "title": "Granite valley",
-   "category": "places",
-   "w": 1920,
-   "h": 1080,
-   "thumb": "thumbs/places/granite-valley.jpg",
-   "view": "view/places/granite-valley.jpg",
-   "files": [
-    {
-     "path": "images/places/granite-valley.jpg",
-     "ext": "jpg",
-     "w": 1920,
-     "h": 1080,
-     "bytes": 641023,
-     "size": "626 KB"
     }
    ]
   }

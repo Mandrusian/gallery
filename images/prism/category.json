@@ -1,15 +1,30 @@
 {
  "title": "Prism",
  "order": 0,
- "description": "Rainbows and prisms drawn on black paper. SVG with PNG preview.",
+ "description": "Rainbow and prism drawn on black paper, three versions. SVG with PNG preview.",
  "titles": {
   "rainbow-black-paper": "Rainbow on black paper",
   "rainbow-black-paper-alt": "Rainbow on black paper, alt",
   "prism-black-paper": "Prism on black paper"
  },
- "pin": [
-  "rainbow-black-paper",
-  "rainbow-black-paper-alt",
-  "prism-black-paper"
+ "groups": [
+  {
+   "id": "rainbow-black-paper",
+   "title": "Rainbow on black paper",
+   "versions": [
+    [
+     "rainbow-black-paper",
+     "Version 1"
+    ],
+    [
+     "rainbow-black-paper-alt",
+     "Version 2"
+    ],
+    [
+     "prism-black-paper",
+     "Version 3"
+    ]
+   ]
+  }
  ]
 }

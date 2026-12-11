@@ -18,4 +18,4 @@ Files that only differ by a trailing `-1920x1080` style size become one entry wi
 
 ## Licences
 
-Prism and Glaze images are my own work. Glaze wallpapers are MIT OR Apache-2.0. The Places images come from wallpaperflare.com and are not mine, they are here as a personal collection.
+Prism and Glaze images are my own work. Glaze wallpapers are MIT OR Apache-2.0.

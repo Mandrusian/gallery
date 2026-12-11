@@ -55,20 +55,31 @@
     if (open < 0) lastFocus = document.activeElement;
     open = i;
     lb.hidden = false; document.body.style.overflow = "hidden";
-    lbImg.src = it.view; lbImg.alt = it.title;
-    $("lb-title").textContent = it.title;
-    $("lb-meta").textContent = it.w + " × " + it.h;
-    const dl = $("lb-dl"); dl.replaceChildren();
-    it.files.forEach((f) => {
-      const a = document.createElement("a");
-      a.href = f.path; a.download = f.path.split("/").pop();
-      a.textContent = f.ext.toUpperCase() + " " + f.w + "×" + f.h;
-      const s = document.createElement("span"); s.textContent = f.size; a.appendChild(s);
-      dl.appendChild(a);
-    });
+    renderVariant(it, 0);
     [shown[i + 1], shown[i - 1]].forEach((n) => { if (n) new Image().src = n.view; });
     if (push) history.replaceState(null, "", location.pathname + (current === "all" ? "" : "?c=" + current) + "#" + it.id);
     $("lb-close").focus();
+  }
+  function renderVariant(it, vi) {
+    const v = it.variants ? it.variants[vi] : it;
+    lbImg.src = v.view; lbImg.alt = it.title;
+    $("lb-title").textContent = it.title;
+    $("lb-meta").textContent = v.w + " \u00d7 " + v.h;
+    const vs = $("lb-vers"); vs.replaceChildren();
+    if (it.variants) it.variants.forEach((x, k) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = x.label; b.setAttribute("aria-pressed", k === vi);
+      b.onclick = () => renderVariant(it, k);
+      vs.appendChild(b);
+    });
+    const dl = $("lb-dl"); dl.replaceChildren();
+    v.files.forEach((f) => {
+      const a = document.createElement("a");
+      a.href = f.path; a.download = f.path.split("/").pop();
+      a.textContent = f.ext.toUpperCase() + " " + f.w + "\u00d7" + f.h;
+      const s = document.createElement("span"); s.textContent = f.size; a.appendChild(s);
+      dl.appendChild(a);
+    });
   }
   function close() {
     if (open < 0) return;

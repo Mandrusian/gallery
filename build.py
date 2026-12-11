@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate manifest.json, thumbs/ and view/ from images/<category>/.
 
-A category.json may hold title, description, order, titles {name: title} and pin [names shown first].
+A category.json may hold title, description, order, titles {name: title} and pin [names shown first] and groups [{id, title, versions: [[name, label]]}] to merge files into one entry with a version switcher.
 
 Add a wallpaper: drop the file into images/<category>/ (make a new folder for a
 new category, optionally with a category.json), then run `python3 build.py`.
@@ -97,6 +97,18 @@ def main():
                 e.pop("_file")
             items.append({"id": f"{cdir.name}-{key}", "title": meta.get("titles", {}).get(key, pretty(key)), "category": cdir.name,
                           "w": best["w"], "h": best["h"], "thumb": thumb, "view": view, "files": entries})
+        for g in meta.get("groups", []):
+            ids = {f"{cdir.name}-{k}": lbl for k, lbl in g["versions"]}
+            members = [i for i in items if i["id"] in ids]
+            members.sort(key=lambda i: [f"{cdir.name}-{k}" for k, _ in g["versions"]].index(i["id"]))
+            if not members:
+                continue
+            base = dict(members[0])
+            base["id"], base["title"] = f"{cdir.name}-{g['id']}", g["title"]
+            base["variants"] = [{"label": ids[m["id"]], "view": m["view"], "w": m["w"], "h": m["h"],
+                                 "files": m["files"]} for m in members]
+            items = [i for i in items if i["id"] not in ids]
+            items.insert(0, base)
         cats.append({"id": cdir.name, "title": meta.get("title", pretty(cdir.name)),
                      "description": meta.get("description", ""), "order": meta.get("order", 99),
                      "items": items})
