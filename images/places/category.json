@@ -1,0 +1,10 @@
+{
+ "title": "Places",
+ "order": 2,
+ "description": "Landscape and city wallpapers collected from wallpaperflare.com. Not my artwork.",
+ "titles": {
+  "crater-lake": "Crater lake",
+  "apartment-blocks": "Apartment blocks",
+  "granite-valley": "Granite valley"
+ }
+}

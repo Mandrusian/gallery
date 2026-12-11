@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery</title>
+<meta name="description" content="Wallpapers and images by Xavi. Browse by category and download.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Gallery">
+<meta property="og:description" content="Wallpapers and images by Xavi. Browse by category and download.">
+<meta property="og:image" content="https://gallery.mandrusia.com/view/prism/rainbow-black-paper.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="./">gallery</a>
+  <nav id="filters" aria-label="Categories"></nav>
+</header>
+<main>
+  <p class="blurb" id="blurb"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>Nothing here yet.</p>
+</main>
+<footer class="foot">
+  <span id="total"></span>
+  <a href="https://github.com/Mandrusian/gallery">source</a>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb-close" id="lb-close" aria-label="Close">close</button>
+  <button class="lb-nav prev" id="lb-prev" aria-label="Previous">&lsaquo;</button>
+  <button class="lb-nav next" id="lb-next" aria-label="Next">&rsaquo;</button>
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="lb-bar">
+    <div class="lb-info"><span id="lb-title"></span><span class="dim" id="lb-meta"></span></div>
+    <div class="lb-dl" id="lb-dl"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
